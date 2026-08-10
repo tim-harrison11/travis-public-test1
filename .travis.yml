@@ -1,6 +1,4 @@
-lang: ruby
 os: linux
-dist: jammy
 jobs:
   include:
     - stage: test1
